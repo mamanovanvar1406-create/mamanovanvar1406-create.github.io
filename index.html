@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anvar Mamanov — tarixchi | Portfolio</title>
+<meta name="description" content="Anvar Mamanov — tarixchi, Jizzax davlat pedagogika universiteti talabasi, tarix va huquq o‘qituvchisi. Ta’lim, pedagogik tajriba, ilmiy maqolalar, xalqaro konferensiyalar va yutuqlar.">
+<meta name="author" content="Anvar Mamanov">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Anvar Mamanov — tarixchi, portfolio">
+<meta property="og:description" content="Ta’lim, o‘qituvchilik tajribasi, ilmiy ishlar va yutuqlar.">
+
+<meta name="claude:search" content="Tarixchi talabaning shaxsiy portfolio sayti: ta'lim, o'qituvchilik tajribasi, ilmiy maqolalar va konferensiyalar, yutuqlar bir sahifada. Samarqand koshinlari ruhidagi feruza va oq rangli, peshtoq va gumbaz tasviri tushirilgan bosh qism. Rezyume, CV yoki akademik portfolio sahifasi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Philosopher:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1f22);
+--ink:light-dark(#10282b,#e8f3f2);
+--soft:light-dark(#4b6265,#a9c3c1);
+--tq:light-dark(#0b7f83,#0f6f73);
+--tqd:light-dark(#075a5d,#08484b);
+--tile:light-dark(#e7f4f3,#122d30);
+--line:light-dark(#d3e6e4,#21464a);
+--acc:light-dark(#c2410c,#f08a4b);
+--gold:#e8b94a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Philosopher,Georgia,serif;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4.4vw,44px);margin-bottom:20px}
+h3{font-size:21px;line-height:1.2}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+
+/* hero */
+.hero{background:var(--tq);color:#fff;padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.hero .txt{padding-bottom:clamp(36px,5vw,72px)}
+.hero p.role{font-size:19px;margin:16px 0 6px;opacity:.95}
+.hero h1{font-size:clamp(38px,6vw,64px)}
+.hero .org{margin:0 0 26px;opacity:.85}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:#fff;color:var(--tqd);font-weight:700;text-decoration:none}
+.btn.o{background:transparent;color:#fff;border:2px solid #fff}
+.btn:focus-visible,nav a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+svg.portal{width:100%;height:auto;display:block}
+
+nav{position:sticky;top:0;z-index:5;background:var(--tqd);color:#fff}
+nav .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:6px max(5vw,16px)}
+nav a{padding:10px 12px;text-decoration:none;font-weight:600;border-radius:8px;white-space:nowrap}
+nav a:hover{background:rgba(255,255,255,.12)}
+@media(max-width:900px){nav{position:static}}
+
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.about p{margin:0 0 14px;max-width:62ch}
+.facts{display:grid;gap:14px;align-content:start}
+.fact{border-top:2px solid var(--tq);padding-top:10px}
+.fact b{display:block;font-family:Philosopher,Georgia,serif;font-size:clamp(34px,5vw,48px);line-height:1;color:var(--tq)}
+.fact span{color:var(--soft)}
+
+.tinted{background:var(--tile)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card .when{color:var(--acc);font-weight:700;font-size:15px;margin-bottom:6px}
+.card p{margin:8px 0 0;color:var(--soft)}
+.card ul{margin:10px 0 0;padding-left:20px;color:var(--soft)}
+
+.works{display:grid;gap:0;border-top:1px solid var(--line)}
+.work{display:grid;grid-template-columns:9em minmax(0,1fr) auto;gap:8px 24px;padding:20px 0;border-bottom:1px solid var(--line);align-items:start}
+.work .y{font-weight:700;color:var(--tq)}
+.work h3{font-size:20px}
+.work p{margin:6px 0 0;color:var(--soft)}
+.tag{font-size:14px;font-weight:700;padding:4px 12px;border-radius:999px;white-space:nowrap;border:2px solid currentColor}
+.t1{color:var(--tq)}.t2{color:var(--acc)}.t3{color:var(--soft)}
+@media(max-width:700px){.work{grid-template-columns:minmax(0,1fr)}.work .tag{justify-self:start}}
+
+.wins{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.win{padding:22px;border-radius:14px;background:var(--tq);color:#fff}
+.win b{display:block;font-family:Philosopher,Georgia,serif;font-size:42px;line-height:1;color:var(--gold)}
+.win p{margin:10px 0 0}
+
+footer{background:var(--tqd);color:#fff}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
+footer p{margin:0}
+@media(max-width:760px){
+ .hero .wrap,.about .wrap{grid-template-columns:minmax(0,1fr)}
+ .hero .txt{padding-bottom:8px}
+ svg.portal{max-width:440px;margin:0 auto}
+}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap">
+  <div class="txt">
+   <h1>Anvar Mamanov</h1>
+   <p class="role">Tarixchi, tarix va huquq o‘qituvchisi</p>
+   <p class="org">Jizzax davlat pedagogika universiteti, 3-kurs talabasi</p>
+   <div class="btns">
+    <a class="btn" href="https://orcid.org/0009-0009-3437-6042">ORCID profil</a>
+    <a class="btn o" href="#ilmiy">Ilmiy ishlar</a>
+   </div>
+  </div>
+  <svg class="portal" viewBox="0 0 480 420" role="img" aria-label="Samarqand madrasalari uslubidagi peshtoq va gumbaz">
+   <defs>
+    <linearGradient id="dome" x1="0" x2="1"><stop offset="0" stop-color="#6fd3cf"/><stop offset="1" stop-color="#1b9a9b"/></linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b7f83" stop-opacity="0"/><stop offset="1" stop-color="#095e61" stop-opacity=".6"/></linearGradient>
+    <pattern id="tile" width="22" height="22" patternUnits="userSpaceOnUse">
+     <rect width="22" height="22" fill="#1d5fa8"/>
+     <path d="M11 2 L20 11 L11 20 L2 11Z" fill="#2f86c9"/>
+     <circle cx="11" cy="11" r="3" fill="#e8b94a"/>
+    </pattern>
+   </defs>
+   <rect width="480" height="420" fill="url(#sky)"/>
+   <!-- far minarets -->
+   <rect x="18" y="120" width="34" height="300" fill="#7cc7c4" opacity=".55"/>
+   <rect x="428" y="120" width="34" height="300" fill="#7cc7c4" opacity=".55"/>
+   <path d="M14 120 h42 l-6 -14 h-30z" fill="#7cc7c4" opacity=".55"/>
+   <path d="M424 120 h42 l-6 -14 h-30z" fill="#7cc7c4" opacity=".55"/>
+   <!-- dome -->
+   <path d="M150 170 C150 70 330 70 330 170Z" fill="url(#dome)"/>
+   <path d="M240 84 C300 90 330 130 330 170 L280 170 C282 130 268 100 240 84Z" fill="#11787a" opacity=".55"/>
+   <g stroke="#0b6466" stroke-width="2" opacity=".5"><path d="M190 168 C192 120 215 92 240 84"/><path d="M290 168 C288 120 265 92 240 84"/><path d="M240 84 V168"/></g>
+   <rect x="234" y="56" width="12" height="30" fill="#e8b94a"/><circle cx="240" cy="52" r="7" fill="#e8b94a"/>
+   <rect x="146" y="166" width="188" height="16" fill="#e8b94a"/>
+   <!-- portal (pishtaq) -->
+   <rect x="96" y="182" width="288" height="238" fill="#f4f1e6"/>
+   <rect x="96" y="182" width="288" height="238" fill="url(#tile)" opacity=".95"/>
+   <rect x="96" y="182" width="288" height="18" fill="#e8b94a"/>
+   <rect x="96" y="182" width="16" height="238" fill="#0e3f73" opacity=".5"/>
+   <path d="M150 420 V292 C150 232 240 214 240 214 C240 214 330 232 330 292 V420Z" fill="#fff"/>
+   <path d="M166 420 V296 C166 248 240 232 240 232 C240 232 314 248 314 296 V420Z" fill="#0b4e7d"/>
+   <path d="M240 232 C276 240 314 258 314 296 V420 H262 V300 C262 270 252 248 240 232Z" fill="#083a5e"/>
+   <!-- initials medallion = photo place -->
+   <circle cx="240" cy="330" r="50" fill="#f4f1e6" stroke="#e8b94a" stroke-width="5"/>
+   <text x="240" y="346" text-anchor="middle" font-family="Philosopher,Georgia,serif" font-size="44" font-weight="700" fill="#0b4e7d">AM</text>
+   <rect x="96" y="412" width="288" height="8" fill="#0e3f73" opacity=".4"/>
+  </svg>
+ </div>
+</header>
+
+<nav aria-label="Bo‘limlar"><div class="scroll">
+ <a href="#haqimda">Haqimda</a><a href="#talim">Ta’lim</a><a href="#tajriba">Tajriba</a><a href="#ilmiy">Ilmiy ishlar</a><a href="#yutuqlar">Yutuqlar</a><a href="#aloqa">Aloqa</a>
+</div></nav>
+
+<section class="band about" id="haqimda">
+ <div class="wrap">
+  <div>
+   <h2>O‘zbekiston tarixini o‘rganaman va o‘qitaman</h2>
+   <p>Men Jizzax davlat pedagogika universitetining tarix yo‘nalishi talabasiman. Ilmiy qiziqishlarim O‘zbekiston va Markaziy Osiyo tarixining turli davrlarini qamrab oladi: jadidlar harakati, sovet davri, Amir Temur davri va zamonaviy tarix.</p>
+   <p>O‘quv markazida tarix va huquq fanlaridan dars beraman, o‘quvchilarni milliy sertifikat imtihonlariga tayyorlayman. Xalqaro konferensiyalarda ishtirok etib, tadqiqotlarimni ingliz tilida ham taqdim etaman.</p>
+  </div>
+  <div class="facts" id="facts"></div>
+ </div>
+</section>
+
+<section class="band tinted" id="talim">
+ <div class="wrap">
+  <h2>Ta’lim</h2>
+  <div class="cols">
+   <div class="card">
+    <div class="when">Hozirda, 3-kurs</div>
+    <h3>A. Qodiriy nomidagi Jizzax davlat pedagogika universiteti</h3>
+    <p>Ijtimoiy fanlar pedagogikasi oliy maktabi. Mutaxassislik: tarix. 313-24 guruh.</p>
+    <p>Ilmiy rahbar: Akbar Valiyev</p>
+   </div>
+   <div class="card">
+    <div class="when">Ilmiy identifikator</div>
+    <h3>ORCID: 0009-0009-3437-6042</h3>
+    <p>Maqola va tezislarimda shu identifikator bilan qayd etilaman.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="tajriba">
+ <div class="wrap">
+  <h2>Pedagogik va kasbiy tajriba</h2>
+  <div class="cols">
+   <div class="card">
+    <div class="when">Hozirda</div>
+    <h3>Tarix va huquq o‘qituvchisi, Kelajak markazlari</h3>
+    <ul><li>O‘quvchilarni tarix va huquq fanlaridan milliy sertifikat imtihonlariga tayyorlash</li></ul>
+   </div>
+   <div class="card">
+    <div class="when">2026</div>
+    <h3>Pedagogik amaliyot, Temuriylar Akademiyasi</h3>
+    <ul><li>Tarix fanidan sinfdan tashqari ishlarni o‘rganish va tahlil qilish</li><li>Bo‘sh o‘zlashtiruvchi o‘quvchilar bilan ishlash mexanizmini tahlil qilish</li></ul>
+   </div>
+   <div class="card">
+    <div class="when">2026</div>
+    <h3>Reklama va kontent, Xalqaro Biznes Boshqaruv Akademiyasi</h3>
+    <ul><li>Reklama plakatlari tayyorlash</li><li>Akademiyaning Telegram guruhi uchun postlar yozish</li></ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band tinted" id="ilmiy">
+ <div class="wrap">
+  <h2>Ilmiy ishlar va konferensiyalar</h2>
+  <div class="works" id="works"></div>
+ </div>
+</section>
+
+<section class="band" id="yutuqlar">
+ <div class="wrap">
+  <h2>Yutuqlar va jamoat ishlari</h2>
+  <div class="wins">
+   <div class="win"><b>1-o‘rin</b><p>XDP tomonidan o‘tkazilgan «Zakovat» intellektual o‘yini</p></div>
+   <div class="win"><b>2-o‘rin</b><p>«Zakovat» intellektual o‘yini</p></div>
+   <div class="win"><b>Yordamchi</b><p>JDPU «Tarixchi kitobxonlar» guruhining «Kitobxon talaba» tanlovi, 23 aprel</p></div>
+  </div>
+ </div>
+</section>
+
+<footer class="band" id="aloqa">
+ <div class="wrap">
+  <div>
+   <h2 style="margin-bottom:8px">Aloqa</h2>
+   <p>Hamkorlik, ilmiy loyiha va ish takliflari uchun.</p>
+  </div>
+  <div class="btns">
+   <a class="btn" href="mailto:mamanovanvar13@gmail.com">mamanovanvar13@gmail.com</a>
+   <a class="btn o" href="https://orcid.org/0009-0009-3437-6042">orcid.org/0009-0009-3437-6042</a>
+  </div>
+ </div>
+</footer>
+
+<script>
+{
+ const facts=[["5","xalqaro konferensiya va to‘plamga yuborilgan ilmiy ish"],["2","fan bo‘yicha dars beraman: tarix va huquq"],["3","intellektual tanlov va tadbirlar"]];
+ document.getElementById('facts').innerHTML=facts.map(f=>`<div class="fact"><b>${f[0]}</b><span>${f[1]}</span></div>`).join('');
+
+ const works=[
+  ["2027, iyun","«Samarchand by Oxus, Temir’s Throne»: Timur and Central Asia in Milton’s Paradise Lost","14-Xalqaro Milton simpoziumi (IMS14), Karoli universiteti, Budapesht, Vengriya","Ko‘rib chiqilmoqda","t3"],
+  ["2027, fevral","Sovet O‘zbekistonida ayollarning ilm-fanga kirib kelishi (1920–1991)","WinS 2027 «Women in Science», Mikolas Romeris universiteti, Vilnyus, Litva. Onlayn ishtirok","Tezis yuborilgan","t3"],
+  ["2026, dekabr","Rebuilding Tashkent after 1966: Historical Lessons in Coordination, Housing Reconstruction and “Building Back Better”","IDSTS 2026, BRIN, Indoneziya. Springer Nature uchun «From Risk to Recovery» to‘plamiga bob sifatida qabul qilingan","Qabul qilingan","t2"],
+  ["2026, dekabr","Rossiya Turkistonidagi usul-i jadid maktablari «ijodiy buzilish» nuqtai nazaridan","XX Xalqaro ilmiy kunlar, MATE Karoy Robert kampusi, Gyöngyös, Vengriya","Nashr etilgan","t1"],
+  ["2026, may","Sun’iy intellekt nutq texnologiyalariga turkiy tillarning moslashtirilishi: o‘zbek va ozarbayjon tillari misolida","«Birinchi Turkologiya qurultoyining 100 yilligi: til muammolari», Ozarbayjon davlat pedagogika universiteti, Boku","Nashr etilgan","t1"]
+ ];
+ document.getElementById('works').innerHTML=works.map(w=>`<div class="work"><div class="y">${w[0]}</div><div><h3>${w[1]}</h3><p>${w[2]}</p></div><span class="tag ${w[4]}">${w[3]}</span></div>`).join('');
+}
+</script>
+</body>
+</html>
