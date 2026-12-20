@@ -156,7 +156,11 @@ footer p{margin:0}
    <p>Men Jizzax davlat pedagogika universitetining tarix yo‘nalishi talabasiman. Ilmiy qiziqishlarim O‘zbekiston va Markaziy Osiyo tarixining turli davrlarini qamrab oladi: jadidlar harakati, sovet davri, Amir Temur davri va zamonaviy tarix.</p>
    <p>O‘quv markazida tarix va huquq fanlaridan dars beraman, o‘quvchilarni milliy sertifikat imtihonlariga tayyorlayman. Xalqaro konferensiyalarda ishtirok etib, tadqiqotlarimni ingliz tilida ham taqdim etaman.</p>
   </div>
-  <div class="facts" id="facts"></div>
+  <div class="facts">
+   <div class="fact"><b>5</b><span>xalqaro konferensiya va to‘plamga yuborilgan ilmiy ish</span></div>
+   <div class="fact"><b>2</b><span>fan bo‘yicha dars beraman: tarix va huquq</span></div>
+   <div class="fact"><b>3</b><span>intellektual tanlov va tadbirlar</span></div>
+  </div>
  </div>
 </section>
 
@@ -205,7 +209,13 @@ footer p{margin:0}
 <section class="band tinted" id="ilmiy">
  <div class="wrap">
   <h2>Ilmiy ishlar va konferensiyalar</h2>
-  <div class="works" id="works"></div>
+  <div class="works">
+   <div class="work"><div class="y">2027, iyun</div><div><h3>«Samarchand by Oxus, Temir’s Throne»: Timur and Central Asia in Milton’s Paradise Lost</h3><p>14-Xalqaro Milton simpoziumi (IMS14), Karoli universiteti, Budapesht, Vengriya</p></div><span class="tag t3">Ko‘rib chiqilmoqda</span></div>
+   <div class="work"><div class="y">2027, fevral</div><div><h3>Sovet O‘zbekistonida ayollarning ilm-fanga kirib kelishi (1920–1991)</h3><p>WinS 2027 «Women in Science», Mikolas Romeris universiteti, Vilnyus, Litva. Onlayn ishtirok</p></div><span class="tag t3">Tezis yuborilgan</span></div>
+   <div class="work"><div class="y">2026, dekabr</div><div><h3>Rebuilding Tashkent after 1966: Historical Lessons in Coordination, Housing Reconstruction and “Building Back Better”</h3><p>IDSTS 2026, BRIN, Indoneziya. Springer Nature uchun «From Risk to Recovery» to‘plamiga bob sifatida qabul qilingan</p></div><span class="tag t2">Qabul qilingan</span></div>
+   <div class="work"><div class="y">2026, dekabr</div><div><h3>Rossiya Turkistonidagi usul-i jadid maktablari «ijodiy buzilish» nuqtai nazaridan</h3><p>XX Xalqaro ilmiy kunlar, MATE Karoy Robert kampusi, Gyöngyös, Vengriya</p></div><span class="tag t1">Nashr etilgan</span></div>
+   <div class="work"><div class="y">2026, may</div><div><h3>Sun’iy intellekt nutq texnologiyalariga turkiy tillarning moslashtirilishi: o‘zbek va ozarbayjon tillari misolida</h3><p>«Birinchi Turkologiya qurultoyining 100 yilligi: til muammolari», Ozarbayjon davlat pedagogika universiteti, Boku</p></div><span class="tag t1">Nashr etilgan</span></div>
+  </div>
  </div>
 </section>
 
@@ -233,20 +243,5 @@ footer p{margin:0}
  </div>
 </footer>
 
-<script>
-{
- const facts=[["5","xalqaro konferensiya va to‘plamga yuborilgan ilmiy ish"],["2","fan bo‘yicha dars beraman: tarix va huquq"],["3","intellektual tanlov va tadbirlar"]];
- document.getElementById('facts').innerHTML=facts.map(f=>`<div class="fact"><b>${f[0]}</b><span>${f[1]}</span></div>`).join('');
-
- const works=[
-  ["2027, iyun","«Samarchand by Oxus, Temir’s Throne»: Timur and Central Asia in Milton’s Paradise Lost","14-Xalqaro Milton simpoziumi (IMS14), Karoli universiteti, Budapesht, Vengriya","Ko‘rib chiqilmoqda","t3"],
-  ["2027, fevral","Sovet O‘zbekistonida ayollarning ilm-fanga kirib kelishi (1920–1991)","WinS 2027 «Women in Science», Mikolas Romeris universiteti, Vilnyus, Litva. Onlayn ishtirok","Tezis yuborilgan","t3"],
-  ["2026, dekabr","Rebuilding Tashkent after 1966: Historical Lessons in Coordination, Housing Reconstruction and “Building Back Better”","IDSTS 2026, BRIN, Indoneziya. Springer Nature uchun «From Risk to Recovery» to‘plamiga bob sifatida qabul qilingan","Qabul qilingan","t2"],
-  ["2026, dekabr","Rossiya Turkistonidagi usul-i jadid maktablari «ijodiy buzilish» nuqtai nazaridan","XX Xalqaro ilmiy kunlar, MATE Karoy Robert kampusi, Gyöngyös, Vengriya","Nashr etilgan","t1"],
-  ["2026, may","Sun’iy intellekt nutq texnologiyalariga turkiy tillarning moslashtirilishi: o‘zbek va ozarbayjon tillari misolida","«Birinchi Turkologiya qurultoyining 100 yilligi: til muammolari», Ozarbayjon davlat pedagogika universiteti, Boku","Nashr etilgan","t1"]
- ];
- document.getElementById('works').innerHTML=works.map(w=>`<div class="work"><div class="y">${w[0]}</div><div><h3>${w[1]}</h3><p>${w[2]}</p></div><span class="tag ${w[4]}">${w[3]}</span></div>`).join('');
-}
-</script>
 </body>
 </html>
